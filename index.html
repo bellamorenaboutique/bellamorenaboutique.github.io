@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bella Morena Moda &amp; Estilo</title>
+<meta name="description" content="Vestidos, conjuntos e macaquinhos escolhidos a dedo, e consultoria de moda. Escolha suas peças e fale com a gente pelo WhatsApp.">
+<meta property="og:title" content="Bella Morena Moda &amp; Estilo">
+<meta property="og:description" content="Roupas femininas e consultoria de moda. Escolha suas peças e fale com a gente pelo WhatsApp.">
+<meta property="og:image" content="logo.png">
+<meta name="theme-color" content="#372A22">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&amp;family=Jost:wght@300;400;500&amp;display=swap">
+<style>
+:root{
+  --marrom:#372A22; --texto:#2B201A; --suave:#5E4D45; --vinho:#7A4B45;
+  --rosa:#F4D2D0; --rosa-claro:#FBEDEB; --fundo:#FBF7F4; --linha:#CDB9AF; --borda-escura:#5B4639; --creme:#E9D6D0;
+  --serif:'Bodoni Moda', Georgia, 'Times New Roman', serif;
+  --sans:'Jost', 'Segoe UI', system-ui, sans-serif;
+  --lado:clamp(20px, 6vw, 112px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--fundo);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--marrom)}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--vinho);outline-offset:3px}
+.wrap{max-width:1440px;margin:0 auto;padding-inline:var(--lado)}
+.eyebrow{font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--vinho)}
+h1,h2{font-family:var(--serif);font-weight:400;margin:0;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;border-radius:999px;font-size:16px;font-weight:500;text-decoration:none;border:1.5px solid var(--marrom);cursor:pointer;font-family:var(--sans)}
+.btn-escuro{background:var(--marrom);color:var(--rosa-claro)}
+.btn-escuro:hover{background:#4A3A30;color:#fff}
+.btn-linha{background:transparent;color:var(--marrom)}
+.btn-linha:hover{background:var(--rosa-claro)}
+.ico{width:22px;height:22px;flex-shrink:0}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:20;background:rgba(251,247,244,.96);backdrop-filter:blur(8px);border-bottom:1px solid #EADDD6}
+.topo .wrap{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--marrom)}
+.marca img{width:52px;height:52px;border-radius:50%}
+.marca span{font-family:var(--serif);font-size:22px;letter-spacing:.06em}
+.menu{display:flex;align-items:center;gap:32px}
+.menu a{text-decoration:none;font-size:15px;letter-spacing:.08em;text-transform:uppercase}
+.menu a:hover{color:var(--vinho)}
+.topo .btn{min-height:46px;padding:0 22px;font-size:15px}
+.abre-menu{display:none;width:48px;height:48px;border:0;background:transparent;padding:0;align-items:center;justify-content:center;cursor:pointer}
+
+/* Início */
+.inicio .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:72px;align-items:center;padding-block:72px}
+.inicio-texto{display:flex;flex-direction:column;gap:26px}
+.inicio h1{font-size:clamp(40px,5vw,68px);line-height:1.05;color:var(--texto)}
+.inicio h1 em{color:var(--vinho)}
+.inicio p{margin:0;font-size:19px;line-height:1.6;color:var(--suave);max-width:520px}
+.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.inicio-foto{position:relative;padding-left:90px;padding-bottom:24px}
+.inicio-foto .arco{width:100%;aspect-ratio:440/560;object-fit:cover;object-position:center 30%;border-radius:999px 999px 24px 24px;background:var(--rosa)}
+.inicio-foto .selo{position:absolute;left:0;bottom:24px;width:clamp(120px,14vw,200px);aspect-ratio:1;border-radius:50%;border:8px solid var(--fundo)}
+
+/* Consultoria */
+.consultoria .wrap{padding-block:24px 64px}
+.cartao-consultoria{border-radius:32px;background:var(--rosa);padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.foto-consultora{aspect-ratio:360/392;border-radius:999px 999px 20px 20px;background:var(--rosa-claro);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px}
+.foto-consultora span{padding:8px 16px;border-radius:999px;background:#fff;font-size:13px;letter-spacing:.1em;color:var(--suave)}
+.consultoria-texto{display:flex;flex-direction:column;gap:20px}
+.consultoria h2{font-size:clamp(34px,4vw,52px);line-height:1.05}
+.consultoria p{margin:0;font-size:18px;line-height:1.6;color:#4A3B34;max-width:620px}
+.etapas{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.etapas li{padding:18px 20px;border-radius:16px;background:var(--rosa-claro);display:flex;flex-direction:column;gap:4px;font-size:16px}
+.etapas b{font-family:var(--serif);font-weight:400;font-size:20px;color:var(--vinho)}
+.consultoria .btn{align-self:flex-start;margin-top:6px}
+
+/* Sobre */
+.sobre{background:var(--marrom);color:var(--rosa-claro)}
+.sobre .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(32px,6vw,96px);align-items:center;padding-block:96px}
+.sobre .eyebrow{color:var(--rosa)}
+.sobre-texto{display:flex;flex-direction:column;gap:22px}
+.sobre h2{font-size:clamp(32px,3.6vw,48px);line-height:1.1;color:var(--rosa-claro)}
+.sobre p{margin:0;font-size:18px;line-height:1.7;color:var(--creme)}
+.valores{display:flex;flex-direction:column;gap:18px}
+.valores div{padding:22px 26px;border-radius:16px;border:1px solid var(--borda-escura);display:flex;flex-direction:column;gap:6px}
+.valores b{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--rosa)}
+.valores span{font-size:16px;color:var(--creme)}
+
+/* Coleção */
+.colecao .wrap{padding-block:104px;display:flex;flex-direction:column;gap:32px}
+.colecao-topo{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px}
+.colecao-topo>div:first-child{display:flex;flex-direction:column;gap:14px}
+.colecao h2{font-size:clamp(36px,4vw,52px)}
+.colecao-topo p{margin:0;color:var(--suave)}
+.pilulas{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pilula{min-height:44px;min-width:44px;padding:0 20px;border-radius:999px;border:1px solid var(--linha);background:transparent;color:var(--marrom);font-family:var(--sans);font-size:15px;cursor:pointer}
+.pilula:hover{border-color:var(--marrom)}
+.pilula[aria-pressed="true"]{background:var(--marrom);border-color:var(--marrom);color:var(--rosa-claro)}
+.linha-tamanho{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.linha-tamanho .eyebrow{margin-right:6px}
+.tam-select{display:none}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:44px 28px}
+.peca{display:flex;flex-direction:column;gap:12px}
+.peca .foto{position:relative;aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:var(--rosa);border:3px solid transparent;background-clip:padding-box}
+.peca .foto img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.peca.marcada .foto{border-color:var(--marrom)}
+.peca.esgotada .foto img{filter:grayscale(.6);opacity:.7}
+.selo-esgotada{position:absolute;top:12px;left:12px;padding:5px 12px;border-radius:999px;background:var(--marrom);color:var(--rosa-claro);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.info{display:flex;flex-direction:column;gap:3px;flex-grow:1}
+.cod{font-size:13px;letter-spacing:.12em;color:var(--vinho);font-weight:500}
+.nome{font-size:16px;line-height:1.3}
+.det{font-size:13px;color:var(--suave)}
+.tam-preco{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 8px}
+.tam-preco span:first-child{font-size:14px;color:var(--suave)}
+.preco{font-size:16px;font-weight:500;color:var(--marrom)}
+.quero{min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--linha);background:#fff;display:flex;align-items:center;gap:10px;cursor:pointer;font-size:15px}
+.quero input{width:20px;height:20px;margin:0;accent-color:var(--marrom);flex-shrink:0}
+.peca.marcada .quero{background:var(--rosa-claro)}
+.peca.esgotada .quero{cursor:not-allowed;color:var(--suave);background:#F3ECE8}
+.aviso{padding:36px 28px;border-radius:20px;background:var(--rosa-claro);text-align:center;color:#4A3B34}
+.carregando{grid-column:1/-1;padding:40px;text-align:center;color:var(--suave)}
+.barra{border-radius:20px;background:var(--marrom);color:var(--rosa-claro);padding:16px 16px 16px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.barra-texto{display:flex;flex-direction:column;gap:2px}
+.barra-texto b{font-weight:400;font-size:18px}
+.barra-texto span{font-size:15px;color:var(--creme)}
+.barra .btn{background:var(--rosa);border-color:var(--rosa);color:var(--texto);border-radius:14px;min-height:56px}
+.barra .btn:hover{background:#fff}
+.vazio{border-radius:20px;border:1.5px dashed var(--linha);padding:24px 28px;color:var(--suave)}
+.mais{align-self:center}
+
+/* Contato */
+.contato{background:var(--rosa-claro)}
+.contato .wrap{padding-block:88px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:40px}
+.contato-texto{display:flex;flex-direction:column;gap:22px}
+.contato h2{font-size:clamp(34px,4vw,48px)}
+.dados{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,auto));gap:16px 40px;font-size:18px}
+.dados li{display:flex;align-items:center;gap:12px}
+.dados a{text-decoration:none}
+.dados a:hover{text-decoration:underline}
+
+/* Rodapé */
+.rodape{background:var(--marrom);color:var(--creme);font-size:14px}
+.rodape .wrap{padding-block:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.rodape .marca-r{display:flex;align-items:center;gap:14px}
+.rodape img{width:64px;height:64px;border-radius:50%;border:1px solid var(--borda-escura)}
+.rodape nav{display:flex;flex-wrap:wrap;gap:12px 28px}
+.rodape a{color:var(--rosa);text-decoration:none}
+.rodape a:hover{text-decoration:underline}
+
+/* Tablet */
+@media (max-width:1100px){
+  .menu{gap:22px}
+  .topo .btn-zap{display:none}
+  .etapas{grid-template-columns:minmax(0,1fr)}
+}
+/* Celular */
+@media (max-width:820px){
+  body{font-size:16px}
+  .topo .wrap{height:72px}
+  .marca img{width:44px;height:44px}
+  .marca span{font-size:19px}
+  .abre-menu{display:inline-flex}
+  .menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--fundo);border-bottom:1px solid #EADDD6;padding:8px var(--lado) 20px}
+  .menu.aberto{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid #EFE3DD}
+  .menu .btn-menu-zap{display:flex;margin-top:14px;border-bottom:0}
+  .inicio .wrap{grid-template-columns:minmax(0,1fr);gap:32px;padding-block:40px 48px}
+  .inicio p{font-size:17px}
+  .acoes{flex-direction:column}
+  .acoes .btn{width:100%}
+  .inicio-foto{padding-left:0;max-width:420px;width:100%;margin-left:auto}
+  .inicio-foto .arco{width:78%;margin-left:auto}
+  .inicio-foto .selo{width:132px;bottom:0;border-width:6px}
+  .consultoria .wrap{padding-inline:16px;padding-block:8px 48px}
+  .cartao-consultoria{grid-template-columns:minmax(0,1fr);border-radius:28px;padding:32px 24px}
+  .foto-consultora{aspect-ratio:auto;height:260px;order:2}
+  .consultoria-texto{display:contents}
+  .consultoria .eyebrow{order:0}.consultoria h2{order:0}.consultoria p{order:1}
+  .etapas{order:3}
+  .consultoria .btn{order:4;width:100%}
+  .sobre .wrap{grid-template-columns:minmax(0,1fr);padding-block:64px}
+  .colecao .wrap{padding-block:64px;gap:24px}
+  .linha-tamanho{display:none}
+  .tam-select{display:flex;align-items:center;gap:12px}
+  .tam-select select{flex-grow:1;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--linha);background:#fff;color:var(--texto);font-family:var(--sans);font-size:15px}
+  .pilula{padding:0 16px}
+  .grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}
+  .peca{gap:10px}
+  .nome{font-size:15px}
+  .tam-preco{flex-direction:column;align-items:flex-start}
+  .quero{font-size:14px;padding:0 10px}
+  .barra{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:30;padding:14px;box-shadow:0 10px 30px rgba(43,32,26,.25)}
+  .barra .btn{width:100%;min-height:50px}
+  body.com-barra{padding-bottom:150px}
+  .contato .wrap{padding-block:64px;flex-direction:column;align-items:stretch}
+  .dados{grid-template-columns:minmax(0,1fr);font-size:16px}
+  .contato .btn{width:100%}
+  .rodape .wrap{flex-direction:column;text-align:center}
+  .rodape .marca-r{flex-direction:column}
+  .rodape nav{justify-content:center}
+}
+@media (min-width:821px){.menu .btn-menu-zap{display:none}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="logo.png" alt="Logo Bella Morena"><span>BELLA MORENA</span></a>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#consultoria">Consultoria</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#colecao">Coleção</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn-escuro btn-menu-zap" data-zap="Olá! Vim pelo site da Bella Morena." href="#">Falar no WhatsApp</a>
+    </nav>
+    <a class="btn btn-escuro btn-zap" data-zap="Olá! Vim pelo site da Bella Morena." href="#">Falar no WhatsApp</a>
+    <button class="abre-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#372A22" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+<section class="inicio" id="inicio">
+  <div class="wrap">
+    <div class="inicio-texto">
+      <div class="eyebrow">Moda &amp; Estilo</div>
+      <h1>Looks que valorizam você, <em>do dia a dia</em> às ocasiões especiais.</h1>
+      <p>Vestidos, conjuntos e macaquinhos escolhidos a dedo, e uma consultoria de moda para ajudar você a descobrir o seu estilo.</p>
+      <div class="acoes">
+        <a class="btn btn-escuro" href="#colecao">Ver coleção</a>
+        <a class="btn btn-linha" href="#consultoria">Conheça a consultoria</a>
+      </div>
+    </div>
+    <div class="inicio-foto">
+      <img class="arco" src="fotos/2000-07.jpg" alt="Vestido Tricô Marrom">
+      <img class="selo" src="logo.png" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="consultoria" id="consultoria">
+  <div class="wrap">
+    <div class="cartao-consultoria">
+      <div class="foto-consultora"><span>[FOTO DA CONSULTORA]</span></div>
+      <div class="consultoria-texto">
+        <div class="eyebrow">Serviço exclusivo</div>
+        <h2>Consultoria de moda</h2>
+        <p>Um atendimento individual para você entender o que mais combina com o seu corpo, a sua rotina e o seu jeito.</p>
+        <ol class="etapas">
+          <li><b>01</b>Descoberta do seu estilo</li>
+          <li><b>02</b>Montagem de looks</li>
+          <li><b>03</b>Orientação de compras</li>
+        </ol>
+        <a class="btn btn-escuro" data-zap="Olá! Quero saber mais sobre a consultoria de moda." href="#">Agendar pelo WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap">
+    <div class="sobre-texto">
+      <div class="eyebrow">Sobre nós</div>
+      <h2>Moda que abraça o seu jeito de ser.</h2>
+      <p>A Bella Morena Moda &amp; Estilo nasceu do amor pela moda feminina. [CONTE AQUI A HISTÓRIA DA LOJA: quando começou, quem é você e o que te inspira.]</p>
+    </div>
+    <div class="valores">
+      <div><b>Peças escolhidas a dedo</b><span>Cada look é selecionado pensando em caimento e conforto.</span></div>
+      <div><b>Atendimento próximo</b><span>Tire dúvidas de tamanho e combinação direto pelo WhatsApp.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="colecao" id="colecao">
+  <div class="wrap">
+    <div class="colecao-topo">
+      <div>
+        <div class="eyebrow">Coleção</div>
+        <h2>Nossos looks</h2>
+        <p>Marque as peças que você gostou e envie a lista pelo WhatsApp.</p>
+      </div>
+      <div class="pilulas" id="filtro-tipo" role="group" aria-label="Filtrar por tipo de peça"></div>
+    </div>
+    <div class="linha-tamanho" role="group" aria-label="Filtrar por tamanho">
+      <span class="eyebrow">Tamanho</span>
+      <span class="pilulas" id="filtro-tam"></span>
+    </div>
+    <label class="tam-select eyebrow" for="sel-tam">Tamanho
+      <select id="sel-tam"></select>
+    </label>
+    <div class="grade" id="grade" aria-live="polite"><p class="carregando">Carregando as peças…</p></div>
+    <div class="aviso" id="sem-pecas" hidden>Nenhuma peça encontrada com esses filtros. Tente outro tamanho ou tipo de peça.</div>
+    <div class="vazio" id="vazio">Nenhuma peça selecionada ainda. Marque “Quero esta peça” nas que você gostou.</div>
+    <div class="barra" id="barra" hidden>
+      <div class="barra-texto"><b id="resumo"></b><span id="lista"></span></div>
+      <a class="btn" id="enviar" href="#">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>
+        Enviar pelo WhatsApp</a>
+    </div>
+    <a class="btn btn-linha mais" href="https://www.instagram.com/bellmorenaboutique/" target="_blank" rel="noopener">Ver mais no Instagram</a>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="contato-texto">
+      <div class="eyebrow">Contato</div>
+      <h2>Fale com a gente</h2>
+      <ul class="dados">
+        <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#7A4B45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg><a data-zap="Olá! Vim pelo site da Bella Morena." href="#">(12) 97401-2430</a></li>
+        <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#7A4B45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg><a href="https://www.instagram.com/bellmorenaboutique/" target="_blank" rel="noopener">@bellmorenaboutique</a></li>
+        <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#7A4B45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Atendimento: das 9h às 19h</li>
+      </ul>
+    </div>
+    <a class="btn btn-escuro" data-zap="Olá! Vim pelo site da Bella Morena." href="#">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>
+      Chamar no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="marca-r"><img src="logo.png" alt="Logo Bella Morena"><span>© <span id="ano">2026</span> Bella Morena Moda &amp; Estilo</span></div>
+    <nav aria-label="Rodapé">
+      <a href="#inicio">Início</a><a href="#consultoria">Consultoria</a><a href="#sobre">Sobre</a><a href="#colecao">Coleção</a><a href="#contato">Contato</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+/* ===== Configuração ===== */
+// Número do WhatsApp da loja: só dígitos, com 55 + DDD.
+var WHATSAPP = '5512974012430';
+// Link da planilha do catálogo (Arquivo > Compartilhar > Publicar na Web > CSV).
+var PLANILHA = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSBB3rYH3klRt_3UwffQMmi6Ip7askyuOkK8FkUDrSAx7ORfKN7lWSOxP3toeOqbY6FO7xx7v-kdKot/pub?gid=1219043936&single=true&output=csv';
+// Catálogo reserva: usado só se a planilha não carregar.
+var RESERVA = [
+  ['2000-01','Vestido Amarelo','','Vestido','38 a 42','139,90','2000-01.jpg','Disponível'],
+  ['2000-02','Vestido Estampado Marrom','','Vestido','38 a 44','159,99','2000-02.jpg','Disponível'],
+  ['2000-03','Vestido Florido Azul','','Vestido','38 a 42','159,90','2000-03.jpg','Disponível'],
+  ['2000-04','Vestido Jeans','','Vestido','M','159,90','2000-04.jpg','Disponível'],
+  ['2000-05','Vestido Preto','','Vestido','38 a 44','149,90','2000-05.jpg','Disponível'],
+  ['2000-06','Vestido Tricô Azul','','Vestido','38 a 44','209,90','2000-06.jpg','Disponível'],
+  ['2000-07','Vestido Tricô Marrom','','Vestido','38 a 44','209,90','2000-07.jpg','Disponível'],
+  ['2000-08','Conjunto Azul Alfaiataria Marrant','','Conjunto','G','159,90','2000-08.jpg','Disponível'],
+  ['2000-09','Conjunto Amarelo Alfaiataria Marrant','Shorts e colete alongado','Conjunto','G','159,90','2000-09.jpg','Disponível'],
+  ['2000-10','Conjunto Verde Alfaiataria Marrant','Shorts e colete alongado','Conjunto','G','159,90','2000-10.jpg','Disponível'],
+  ['2000-11','Conjunto Lilás','','Conjunto','G','159,90','2000-11.jpg','Disponível'],
+  ['2000-12','Conjunto Shorts Saia Branco','','Conjunto','G','149,90','2000-12.jpg','Disponível'],
+  ['2000-13','Conjunto Shorts Saia Rosa','','Conjunto','G','149,90','2000-13.jpg','Disponível'],
+  ['2000-14','Macaquinho Marrom','','Macaquinho','G','149,90','2000-14.jpg','Disponível'],
+  ['2000-15','Macaquinho Verde','','Macaquinho','G','149,90','2000-15.jpg','Disponível']
+];
+
+/* ===== WhatsApp ===== */
+function zap(texto){ return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto); }
+document.querySelectorAll('[data-zap]').forEach(function(a){
+  a.href = zap(a.getAttribute('data-zap')); a.target = '_blank'; a.rel = 'noopener';
+});
+document.getElementById('enviar').target = '_blank';
+document.getElementById('enviar').rel = 'noopener';
+
+/* ===== Menu do celular ===== */
+var botaoMenu = document.querySelector('.abre-menu'), menu = document.getElementById('menu');
+botaoMenu.addEventListener('click', function(){
+  var aberto = menu.classList.toggle('aberto');
+  botaoMenu.setAttribute('aria-expanded', aberto);
+  botaoMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+});
+menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){
+  menu.classList.remove('aberto'); botaoMenu.setAttribute('aria-expanded', false);
+}); });
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+/* ===== Leitura da planilha ===== */
+function lerCSV(txt){
+  var linhas = [], linha = [], campo = '', aspas = false;
+  txt = txt.replace(/^﻿/, '');
+  for (var i = 0; i < txt.length; i++){
+    var c = txt[i];
+    if (aspas){
+      if (c === '"' && txt[i+1] === '"'){ campo += '"'; i++; }
+      else if (c === '"'){ aspas = false; }
+      else { campo += c; }
+    } else if (c === '"'){ aspas = true; }
+    else if (c === ','){ linha.push(campo); campo = ''; }
+    else if (c === '\n' || c === '\r'){
+      if (c === '\r' && txt[i+1] === '\n') i++;
+      linha.push(campo); linhas.push(linha); linha = []; campo = '';
+    } else { campo += c; }
+  }
+  if (campo !== '' || linha.length){ linha.push(campo); linhas.push(linha); }
+  return linhas;
+}
+function norm(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); }
+function coluna(cab, palavra){ for (var i = 0; i < cab.length; i++){ if (norm(cab[i]).indexOf(palavra) === 0) return i; } return -1; }
+function paraPecas(linhas){
+  var cab = linhas[0];
+  var ix = { cod: coluna(cab,'codigo'), nome: coluna(cab,'nome'), det: coluna(cab,'detalhe'), tipo: coluna(cab,'tipo'),
+             tam: coluna(cab,'tamanho'), valor: coluna(cab,'valor'), foto: coluna(cab,'foto'), sit: coluna(cab,'situacao') };
+  if (ix.cod < 0 || ix.nome < 0) throw new Error('Colunas não encontradas');
+  var v = function(l, k){ return ix[k] >= 0 ? String(l[ix[k]] || '').trim() : ''; };
+  return linhas.slice(1).map(function(l){
+    return { cod: v(l,'cod'), nome: v(l,'nome'), det: v(l,'det'), tipo: v(l,'tipo'), tam: v(l,'tam'),
+             valor: v(l,'valor'), foto: v(l,'foto'), sit: norm(v(l,'sit')) || 'disponivel' };
+  }).filter(function(p){ return p.cod && p.nome && p.sit !== 'oculto'; });
+}
+function precoTexto(v){
+  var s = String(v || '').replace(/[R$\s]/g, '');
+  if (!s) return '';
+  if (s.indexOf(',') >= 0) s = s.replace(/\./g, '').replace(',', '.');
+  var n = parseFloat(s);
+  return isNaN(n) ? v : n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+}
+function fotoURL(f){
+  f = String(f || '').trim();
+  if (!f) return 'logo.png';
+  var m = f.match(/\/d\/([\w-]{20,})/) || f.match(/[?&]id=([\w-]{20,})/);
+  if (m && f.indexOf('google.com') >= 0) return 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w1000';
+  if (/^https?:\/\//.test(f)) return f;
+  return 'fotos/' + f;
+}
+var ORDEM_LETRAS = ['PP','P','M','G','GG','XG','XGG','U','UNICO'];
+function tamanhosDe(t){
+  t = String(t || '').toUpperCase().trim();
+  var faixa = t.match(/^(\d+)\s*(?:A|-|AO|ATÉ|ATE)\s*(\d+)$/);
+  if (faixa){ var out = []; for (var n = +faixa[1]; n <= +faixa[2]; n += 2) out.push(String(n)); return out; }
+  return t.split(/[\/,;]| E /).map(function(x){ return x.trim(); }).filter(Boolean);
+}
+function ordemTam(a, b){
+  var na = /^\d+$/.test(a), nb = /^\d+$/.test(b);
+  if (na && nb) return a - b;
+  if (na !== nb) return na ? -1 : 1;
+  var ia = ORDEM_LETRAS.indexOf(a), ib = ORDEM_LETRAS.indexOf(b);
+  return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+}
+
+/* ===== Catálogo na tela ===== */
+var PECAS = [], tipoAtual = 'todos', tamAtual = 'todos', marcadas = {};
+var grade = document.getElementById('grade');
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function plural(tipo){ var t = tipo.trim(); return t ? t.charAt(0).toUpperCase() + t.slice(1) + (/s$/i.test(t) ? '' : 's') : t; }
+
+function montarFiltros(){
+  var tipos = [];
+  PECAS.forEach(function(p){ var k = norm(p.tipo); if (k && !tipos.some(function(t){ return t.k === k; })) tipos.push({ k: k, label: plural(p.tipo) }); });
+  var ft = document.getElementById('filtro-tipo');
+  ft.innerHTML = [{ k: 'todos', label: 'Todos' }].concat(tipos).map(function(t){
+    return '<button type="button" class="pilula" data-tipo="' + esc(t.k) + '" aria-pressed="' + (t.k === tipoAtual) + '">' + esc(t.label) + '</button>';
+  }).join('');
+  var tams = [];
+  PECAS.forEach(function(p){ p.tams.forEach(function(t){ if (tams.indexOf(t) < 0) tams.push(t); }); });
+  tams.sort(ordemTam);
+  document.getElementById('filtro-tam').innerHTML = ['todos'].concat(tams).map(function(t){
+    return '<button type="button" class="pilula" data-tam="' + esc(t) + '" aria-pressed="' + (t === tamAtual) + '">' + (t === 'todos' ? 'Todos' : esc(t)) + '</button>';
+  }).join('');
+  document.getElementById('sel-tam').innerHTML = ['todos'].concat(tams).map(function(t){
+    return '<option value="' + esc(t) + '">' + (t === 'todos' ? 'Todos os tamanhos' : esc(t)) + '</option>';
+  }).join('');
+}
+function montarGrade(){
+  grade.innerHTML = PECAS.map(function(p, i){
+    var esg = p.sit === 'esgotado';
+    return '<article class="peca' + (esg ? ' esgotada' : '') + '" data-i="' + i + '">' +
+      '<div class="foto"><img loading="lazy" src="' + esc(fotoURL(p.foto)) + '" alt="' + esc(p.nome) + '">' +
+      (esg ? '<span class="selo-esgotada">Esgotada</span>' : '') + '</div>' +
+      '<div class="info"><span class="cod">Nº ' + esc(p.cod) + '</span><span class="nome">' + esc(p.nome) + '</span>' +
+      (p.det ? '<span class="det">' + esc(p.det) + '</span>' : '') +
+      '<div class="tam-preco"><span>Tam. ' + esc(p.tam || '—') + '</span><span class="preco">' + esc(precoTexto(p.valor)) + '</span></div></div>' +
+      '<label class="quero"><input type="checkbox" data-cod="' + esc(p.cod) + '"' + (esg ? ' disabled' : '') + '>' + (esg ? 'Esgotada' : 'Quero esta peça') + '</label>' +
+      '</article>';
+  }).join('');
+}
+function aplicarFiltros(){
+  document.querySelectorAll('#filtro-tipo .pilula').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.tipo === tipoAtual); });
+  document.querySelectorAll('#filtro-tam .pilula').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.tam === tamAtual); });
+  document.getElementById('sel-tam').value = tamAtual;
+  var n = 0;
+  document.querySelectorAll('.peca').forEach(function(el){
+    var p = PECAS[+el.dataset.i];
+    var ok = (tipoAtual === 'todos' || norm(p.tipo) === tipoAtual) && (tamAtual === 'todos' || p.tams.indexOf(tamAtual) >= 0);
+    el.hidden = !ok; if (ok) n++;
+  });
+  document.getElementById('sem-pecas').hidden = n > 0;
+}
+function atualizarSelecao(){
+  var esc_ = PECAS.filter(function(p){ return marcadas[p.cod]; });
+  document.querySelectorAll('.peca').forEach(function(el){ el.classList.toggle('marcada', !!marcadas[PECAS[+el.dataset.i].cod]); });
+  document.getElementById('barra').hidden = esc_.length === 0;
+  document.getElementById('vazio').hidden = esc_.length > 0;
+  document.body.classList.toggle('com-barra', esc_.length > 0);
+  document.getElementById('resumo').textContent = esc_.length === 1 ? '1 peça selecionada' : esc_.length + ' peças selecionadas';
+  document.getElementById('lista').textContent = esc_.map(function(p){ return 'Nº ' + p.cod; }).join(' · ');
+  var msg = 'Olá! Vi no site e tenho interesse nestas peças:\n' + esc_.map(function(p){
+    return '• Nº ' + p.cod + ' – ' + p.nome + ' (Tam. ' + p.tam + ') – ' + precoTexto(p.valor);
+  }).join('\n');
+  document.getElementById('enviar').href = zap(msg);
+}
+document.getElementById('filtro-tipo').addEventListener('click', function(e){
+  var b = e.target.closest('.pilula'); if (!b) return; tipoAtual = b.dataset.tipo; aplicarFiltros();
+});
+document.getElementById('filtro-tam').addEventListener('click', function(e){
+  var b = e.target.closest('.pilula'); if (!b) return; tamAtual = b.dataset.tam; aplicarFiltros();
+});
+document.getElementById('sel-tam').addEventListener('change', function(e){ tamAtual = e.target.value; aplicarFiltros(); });
+grade.addEventListener('change', function(e){
+  var c = e.target; if (!c.matches('input[type=checkbox]')) return;
+  if (c.checked) marcadas[c.dataset.cod] = true; else delete marcadas[c.dataset.cod];
+  atualizarSelecao();
+});
+function iniciar(pecas){
+  PECAS = pecas.map(function(p){ p.tams = tamanhosDe(p.tam); return p; });
+  montarFiltros(); montarGrade(); aplicarFiltros(); atualizarSelecao();
+}
+function reserva(){
+  return RESERVA.map(function(r){ return { cod: r[0], nome: r[1], det: r[2], tipo: r[3], tam: r[4], valor: r[5], foto: r[6], sit: norm(r[7]) }; });
+}
+(function carregar(){
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var tempo = setTimeout(function(){ if (ctrl) ctrl.abort(); }, 8000);
+  fetch(PLANILHA + '&t=' + Date.now(), { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r){ if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function(t){ clearTimeout(tempo); var p = paraPecas(lerCSV(t)); if (!p.length) throw new Error('vazia'); iniciar(p); })
+    .catch(function(){ clearTimeout(tempo); iniciar(reserva()); });
+})();
+</script>
+</body>
+</html>
