@@ -532,10 +532,11 @@ function atualizarSelecao(){
   document.getElementById('vazio').hidden = esc_.length > 0;
   document.body.classList.toggle('com-barra', esc_.length > 0);
   document.getElementById('resumo').textContent = esc_.length === 1 ? '1 peça selecionada' : esc_.length + ' peças selecionadas';
-  document.getElementById('lista').textContent = esc_.map(function(p){ return 'Nº ' + p.cod; }).join(' · ');
-  var msg = 'Olá! Vi no site e tenho interesse nestas peças:\n' + esc_.map(function(p){
-    return '• Nº ' + p.cod + ' – ' + p.nome + ' (Tam. ' + p.tam + ') – ' + precoTexto(p.valor);
-  }).join('\n');
+  document.getElementById('lista').textContent = esc_.map(function(p){ return p.nome; }).join(' · ');
+  var umaSo = esc_.length === 1;
+  var msg = 'Olá, Dani!\n\n' + (umaSo ? 'Me interessei nesta peça:' : 'Me interessei nessas peças:') + '\n\n' + esc_.map(function(p){
+    return '*' + p.nome + '*\n' + new URL(fotoURL(p.foto), location.href).href;
+  }).join('\n\n');
   document.getElementById('enviar').href = zap(msg);
 }
 document.getElementById('filtro-tipo').addEventListener('click', function(e){
