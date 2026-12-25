@@ -534,7 +534,7 @@ function atualizarSelecao(){
   document.getElementById('resumo').textContent = esc_.length === 1 ? '1 peça selecionada' : esc_.length + ' peças selecionadas';
   document.getElementById('lista').textContent = esc_.map(function(p){ return p.nome; }).join(' · ');
   var umaSo = esc_.length === 1;
-  var msg = 'Olá, Dani!\n\n' + (umaSo ? 'Me interessei nesta peça:' : 'Me interessei nessas peças:') + '\n\n' + esc_.map(function(p){
+  var msg = 'Oii, Dani!\n\n' + (umaSo ? 'Me interessei nesta peça:' : 'Me interessei nessas peças:') + '\n\n' + esc_.map(function(p){
     return '*' + p.nome + '*\n' + new URL(fotoURL(p.foto), location.href).href;
   }).join('\n\n');
   document.getElementById('enviar').href = zap(msg);
